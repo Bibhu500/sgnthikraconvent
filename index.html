@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SGN Thukra Convent School | Dalmiyanagar, Dehri-on-Sone, Rohtas, Bihar</title>
+<meta name="description" content="SGN Thukra Convent School – A premier English medium school in Dalmiyanagar, Dehri-on-Sone, Rohtas, Bihar. Nurturing excellence in academics, sports, and character since establishment.">
+<meta name="keywords" content="SGN Thukra Convent, Dalmiyanagar school, Dehri school, Rohtas Bihar school, English medium school, CBSE school Bihar, admission 2025-26">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="SGN Thukra Convent School | Dalmiyanagar, Dehri Rohtas">
+<meta property="og:description" content="Premier English medium school in Dalmiyanagar, Rohtas, Bihar.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://sgnthukraconvent.edu.in/">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        navy: { DEFAULT: '#0B2342', light: '#163564', dark: '#071829' },
+        gold: { DEFAULT: '#C8922A', light: '#E8B84B', dark: '#9E6E18' },
+        cream: '#F8F4EE',
+        stone: '#E8E0D4'
+      },
+      fontFamily: {
+        serif: ['Playfair Display', 'Georgia', 'serif'],
+        sans: ['DM Sans', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  * { box-sizing: border-box; }
+  body { font-family: 'DM Sans', sans-serif; background: #F8F4EE; color: #0B2342; }
+
+  /* NAV */
+  #navbar { transition: all 0.3s ease; }
+  #navbar.scrolled { background: rgba(11,35,66,0.97) !important; box-shadow: 0 4px 30px rgba(0,0,0,0.3); }
+  .nav-link { position: relative; }
+  .nav-link::after { content:''; position:absolute; bottom:-2px; left:0; width:0; height:1px; background:#C8922A; transition:width .3s; }
+  .nav-link:hover::after { width:100%; }
+
+  /* HERO */
+  .hero-bg {
+    background: linear-gradient(135deg, #071829 0%, #0B2342 40%, #163564 70%, #0B2342 100%);
+    position: relative; overflow: hidden;
+  }
+  .hero-bg::before {
+    content:''; position:absolute; inset:0;
+    background: radial-gradient(ellipse 80% 60% at 70% 40%, rgba(200,146,42,0.12) 0%, transparent 70%);
+  }
+  .hero-pattern {
+    position:absolute; inset:0; opacity:0.04;
+    background-image: repeating-linear-gradient(45deg, #C8922A 0, #C8922A 1px, transparent 0, transparent 50%);
+    background-size: 30px 30px;
+  }
+  .badge-ring { border: 2px solid rgba(200,146,42,0.5); border-radius: 50%; }
+
+  /* SECTIONS */
+  .section-tag { letter-spacing: 0.2em; font-size: 0.7rem; text-transform:uppercase; color:#C8922A; font-weight:600; }
+  .gold-line { width:60px; height:3px; background: linear-gradient(90deg, #C8922A, #E8B84B); border-radius:2px; }
+
+  /* CARDS */
+  .stat-card { background:white; border-radius:16px; box-shadow: 0 4px 24px rgba(11,35,66,0.08); border-bottom: 3px solid #C8922A; transition: transform .3s, box-shadow .3s; }
+  .stat-card:hover { transform: translateY(-6px); box-shadow: 0 12px 40px rgba(11,35,66,0.15); }
+  .feature-card { background:white; border-radius:16px; box-shadow: 0 2px 16px rgba(11,35,66,0.07); transition: all .3s; border: 1px solid transparent; }
+  .feature-card:hover { border-color: #C8922A; transform:translateY(-4px); box-shadow: 0 8px 30px rgba(11,35,66,0.12); }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp { from { opacity:0; transform:translateY(30px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+  @keyframes shimmer { 0%,100% { opacity:1; } 50% { opacity:0.6; } }
+  .anim-1 { animation: fadeUp 0.7s ease 0.1s both; }
+  .anim-2 { animation: fadeUp 0.7s ease 0.25s both; }
+  .anim-3 { animation: fadeUp 0.7s ease 0.4s both; }
+  .anim-4 { animation: fadeUp 0.7s ease 0.55s both; }
+  .admission-pulse { animation: shimmer 2s infinite; }
+
+  /* DIVIDER */
+  .wavy { width:100%; height:60px; }
+
+  /* TIMELINE */
+  .timeline-item { position:relative; padding-left:2rem; }
+  .timeline-item::before { content:''; position:absolute; left:0; top:8px; width:10px; height:10px; background:#C8922A; border-radius:50%; }
+  .timeline-item::after { content:''; position:absolute; left:4px; top:18px; width:2px; height:calc(100% + 8px); background: linear-gradient(#C8922A, transparent); }
+  .timeline-item:last-child::after { display:none; }
+
+  /* GALLERY grid */
+  .gallery-grid { display:grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 160px); gap:10px; }
+  .gallery-grid > div:first-child { grid-row: span 2; }
+  .gallery-item { border-radius:12px; overflow:hidden; position:relative; }
+  .gallery-item-inner { width:100%; height:100%; display:flex; align-items:center; justify-content:center; font-size:2rem; transition: transform .4s; }
+  .gallery-item:hover .gallery-item-inner { transform: scale(1.06); }
+
+  /* MOBILE */
+  #mobile-menu { display:none; }
+  #mobile-menu.open { display:block; }
+  @media (max-width: 768px) {
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-template-rows: auto; }
+    .gallery-grid > div:first-child { grid-row: span 1; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-navy/90 backdrop-blur-md" role="navigation" aria-label="Main Navigation">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="flex items-center justify-between h-16">
+      <!-- Logo -->
+      <a href="#home" class="flex items-center gap-3" aria-label="SGN Thukra Convent School Home">
+        <div class="w-10 h-10 rounded-full bg-gold flex items-center justify-center badge-ring text-white font-serif font-bold text-sm leading-none">SGN</div>
+        <div>
+          <div class="text-white font-serif font-bold text-sm leading-tight">SGN Thukra Convent</div>
+          <div class="text-gold text-xs leading-tight">Dalmiyanagar, Rohtas</div>
+        </div>
+      </a>
+      <!-- Desktop Nav -->
+      <div class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#about" class="nav-link text-white/80 hover:text-gold transition-colors">About</a>
+        <a href="#academics" class="nav-link text-white/80 hover:text-gold transition-colors">Academics</a>
+        <a href="#facilities" class="nav-link text-white/80 hover:text-gold transition-colors">Facilities</a>
+        <a href="#gallery" class="nav-link text-white/80 hover:text-gold transition-colors">Gallery</a>
+        <a href="#contact" class="nav-link text-white/80 hover:text-gold transition-colors">Contact</a>
+        <a href="#admission" class="bg-gold hover:bg-gold-dark text-white px-4 py-1.5 rounded-full text-sm font-medium transition-colors admission-pulse">Apply Now</a>
+      </div>
+      <!-- Mobile Toggle -->
+      <button id="menu-btn" aria-label="Toggle menu" aria-expanded="false" class="md:hidden text-white p-2">
+        <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="md:hidden bg-navy-dark border-t border-white/10 px-4 pb-4">
+    <div class="flex flex-col gap-3 pt-3 text-sm">
+      <a href="#about" onclick="closeMobile()" class="text-white/80 hover:text-gold py-1 border-b border-white/10">About</a>
+      <a href="#academics" onclick="closeMobile()" class="text-white/80 hover:text-gold py-1 border-b border-white/10">Academics</a>
+      <a href="#facilities" onclick="closeMobile()" class="text-white/80 hover:text-gold py-1 border-b border-white/10">Facilities</a>
+      <a href="#gallery" onclick="closeMobile()" class="text-white/80 hover:text-gold py-1 border-b border-white/10">Gallery</a>
+      <a href="#contact" onclick="closeMobile()" class="text-white/80 hover:text-gold py-1 border-b border-white/10">Contact</a>
+      <a href="#admission" onclick="closeMobile()" class="bg-gold text-white px-4 py-2 rounded-full text-center font-medium mt-1">Apply Now</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="home" class="hero-bg min-h-screen flex items-center pt-16" aria-label="Hero Section">
+  <div class="hero-pattern"></div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-20 w-full relative">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <p class="section-tag anim-1 mb-3">Est. Dalmiyanagar · Rohtas · Bihar</p>
+        <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight anim-2 mb-4">
+          SGN Thukra <span class="text-gold">Convent</span> School
+        </h1>
+        <p class="text-white/70 text-lg anim-3 mb-8 max-w-lg leading-relaxed">
+          Nurturing young minds with quality English-medium education in the heart of Dalmiyanagar, Dehri-on-Sone. Where knowledge meets character.
+        </p>
+        <div class="flex flex-wrap gap-4 anim-4">
+          <a href="#admission" class="bg-gold hover:bg-gold-light text-white px-7 py-3 rounded-full font-semibold transition-all shadow-lg hover:shadow-gold/30 hover:scale-105">
+            Admission 2025–26
+          </a>
+          <a href="#about" class="border border-white/30 hover:border-gold text-white hover:text-gold px-7 py-3 rounded-full font-medium transition-all">
+            Learn More ↓
+          </a>
+        </div>
+      </div>
+      <!-- Stats -->
+      <div class="grid grid-cols-2 gap-4 anim-3">
+        <div class="stat-card p-6 text-center">
+          <div class="text-4xl font-serif font-bold text-navy">25+</div>
+          <div class="text-xs text-gray-500 mt-1 uppercase tracking-widest">Years of Excellence</div>
+        </div>
+        <div class="stat-card p-6 text-center">
+          <div class="text-4xl font-serif font-bold text-navy">1200+</div>
+          <div class="text-xs text-gray-500 mt-1 uppercase tracking-widest">Students</div>
+        </div>
+        <div class="stat-card p-6 text-center">
+          <div class="text-4xl font-serif font-bold text-navy">60+</div>
+          <div class="text-xs text-gray-500 mt-1 uppercase tracking-widest">Trained Faculty</div>
+        </div>
+        <div class="stat-card p-6 text-center">
+          <div class="text-4xl font-serif font-bold text-navy">100%</div>
+          <div class="text-xs text-gray-500 mt-1 uppercase tracking-widest">Board Result</div>
+        </div>
+      </div>
+    </div>
+    <!-- Scroll cue -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 text-white/40 text-xs flex flex-col items-center gap-1 animate-bounce">
+      <span>Scroll</span>
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="py-20 bg-cream" aria-label="About Section">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <!-- Left: Text -->
+      <div>
+        <p class="section-tag mb-2">Who We Are</p>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-navy mb-4">A Legacy of <span class="text-gold">Learning</span> in Rohtas</h2>
+        <div class="gold-line mb-6"></div>
+        <p class="text-gray-600 leading-relaxed mb-5">
+          SGN Thukra Convent School is one of the distinguished English-medium schools serving the community of Dalmiyanagar, Dehri-on-Sone in Rohtas District, Bihar. Rooted in the industrial heartland of Dalmianagar — founded in the 1930s by Ramkrishna Dalmia — the school embodies the region's spirit of progress and ambition.
+        </p>
+        <p class="text-gray-600 leading-relaxed mb-8">
+          Our institution provides comprehensive education from Nursery through Senior Secondary levels, with a curriculum designed to build analytical thinking, moral character, and competitive readiness. We blend traditional values with modern teaching methodologies to produce well-rounded citizens.
+        </p>
+        <!-- Timeline -->
+        <div class="space-y-5">
+          <div class="timeline-item">
+            <h4 class="font-semibold text-navy text-sm">Founded in Dalmiyanagar</h4>
+            <p class="text-xs text-gray-500 mt-0.5">Established to serve the growing educational needs of families in the Dehri-on-Sone region</p>
+          </div>
+          <div class="timeline-item">
+            <h4 class="font-semibold text-navy text-sm">Academic Milestones</h4>
+            <p class="text-xs text-gray-500 mt-0.5">Consistent record of students excelling in board examinations and competitive entrance tests</p>
+          </div>
+          <div class="timeline-item">
+            <h4 class="font-semibold text-navy text-sm">Expansion & Recognition</h4>
+            <p class="text-xs text-gray-500 mt-0.5">Upgraded facilities, trained faculty additions, and growing alumni network across Bihar and India</p>
+          </div>
+        </div>
+      </div>
+      <!-- Right: Values -->
+      <div class="grid grid-cols-2 gap-4">
+        <div class="feature-card p-6">
+          <div class="text-3xl mb-3">📚</div>
+          <h3 class="font-serif font-bold text-navy mb-1">Academic Excellence</h3>
+          <p class="text-xs text-gray-500 leading-relaxed">Rigorous curriculum with focus on conceptual clarity from early grades</p>
+        </div>
+        <div class="feature-card p-6">
+          <div class="text-3xl mb-3">🌱</div>
+          <h3 class="font-serif font-bold text-navy mb-1">Value Education</h3>
+          <p class="text-xs text-gray-500 leading-relaxed">Character building, discipline, and moral development alongside academics</p>
+        </div>
+        <div class="feature-card p-6">
+          <div class="text-3xl mb-3">🏆</div>
+          <h3 class="font-serif font-bold text-navy mb-1">Co-curriculars</h3>
+          <p class="text-xs text-gray-500 leading-relaxed">Sports, cultural events, debates, and extracurricular excellence</p>
+        </div>
+        <div class="feature-card p-6">
+          <div class="text-3xl mb-3">🤝</div>
+          <h3 class="font-serif font-bold text-navy mb-1">Community Trust</h3>
+          <p class="text-xs text-gray-500 leading-relaxed">Deeply trusted by families across Dalmiyanagar and Dehri since inception</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ACADEMICS ===== -->
+<section id="academics" class="py-20 bg-white" aria-label="Academics Section">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-14">
+      <p class="section-tag mb-2">Education Framework</p>
+      <h2 class="font-serif text-3xl md:text-4xl font-bold text-navy">Our <span class="text-gold">Academic</span> Programs</h2>
+      <div class="gold-line mx-auto mt-4"></div>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Cards -->
+      <div class="feature-card p-6 border-t-4 border-blue-200">
+        <div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center mb-4 text-xl">🌼</div>
+        <h3 class="font-serif font-bold text-navy mb-2">Pre-Primary</h3>
+        <p class="text-xs text-gray-500 mb-3">Nursery · LKG · UKG</p>
+        <p class="text-sm text-gray-600">Play-based learning, early literacy, and social development in a nurturing environment.</p>
+      </div>
+      <div class="feature-card p-6 border-t-4 border-green-200">
+        <div class="w-12 h-12 rounded-full bg-green-50 flex items-center justify-center mb-4 text-xl">✏️</div>
+        <h3 class="font-serif font-bold text-navy mb-2">Primary School</h3>
+        <p class="text-xs text-gray-500 mb-3">Class I – V</p>
+        <p class="text-sm text-gray-600">Strong foundation in English, Mathematics, EVS, Hindi, and Computer Science.</p>
+      </div>
+      <div class="feature-card p-6 border-t-4 border-yellow-200">
+        <div class="w-12 h-12 rounded-full bg-yellow-50 flex items-center justify-center mb-4 text-xl">🔬</div>
+        <h3 class="font-serif font-bold text-navy mb-2">Middle School</h3>
+        <p class="text-xs text-gray-500 mb-3">Class VI – VIII</p>
+        <p class="text-sm text-gray-600">Science, Social Studies, and language skills with lab practicals and projects.</p>
+      </div>
+      <div class="feature-card p-6 border-t-4 border-gold">
+        <div class="w-12 h-12 rounded-full bg-amber-50 flex items-center justify-center mb-4 text-xl">🎓</div>
+        <h3 class="font-serif font-bold text-navy mb-2">Secondary</h3>
+        <p class="text-xs text-gray-500 mb-3">Class IX – XII</p>
+        <p class="text-sm text-gray-600">Board preparation with Science, Commerce & Arts streams, career counselling included.</p>
+      </div>
+    </div>
+    <!-- Subject Highlights -->
+    <div class="mt-12 bg-navy rounded-2xl p-8 grid md:grid-cols-3 gap-6 text-white">
+      <div>
+        <h4 class="font-serif font-bold text-gold mb-3">Core Subjects</h4>
+        <ul class="text-sm text-white/70 space-y-1">
+          <li>• English (Literature & Grammar)</li>
+          <li>• Mathematics & Science</li>
+          <li>• Hindi & Sanskrit</li>
+          <li>• Social Science</li>
+          <li>• Computer Applications</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-serif font-bold text-gold mb-3">Senior Streams</h4>
+        <ul class="text-sm text-white/70 space-y-1">
+          <li>• Science (PCM / PCB)</li>
+          <li>• Commerce with Accounts</li>
+          <li>• Arts / Humanities</li>
+          <li>• Vocational subjects</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-serif font-bold text-gold mb-3">Competitive Prep</h4>
+        <ul class="text-sm text-white/70 space-y-1">
+          <li>• IIT-JEE Foundation</li>
+          <li>• NEET preparation guidance</li>
+          <li>• Olympiad training</li>
+          <li>• Scholarship test coaching</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FACILITIES ===== -->
+<section id="facilities" class="py-20 bg-stone" aria-label="Facilities Section">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-14">
+      <p class="section-tag mb-2">Infrastructure</p>
+      <h2 class="font-serif text-3xl md:text-4xl font-bold text-navy">World-Class <span class="text-gold">Facilities</span></h2>
+      <div class="gold-line mx-auto mt-4"></div>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="feature-card bg-white p-6 flex gap-4">
+        <div class="text-3xl shrink-0">🏫</div>
+        <div><h4 class="font-semibold text-navy mb-1">Spacious Classrooms</h4><p class="text-sm text-gray-500">Well-ventilated, bright classrooms designed for interactive learning with smart boards</p></div>
+      </div>
+      <div class="feature-card bg-white p-6 flex gap-4">
+        <div class="text-3xl shrink-0">🔭</div>
+        <div><h4 class="font-semibold text-navy mb-1">Science Laboratories</h4><p class="text-sm text-gray-500">Fully equipped Physics, Chemistry, and Biology labs for hands-on experiments</p></div>
+      </div>
+      <div class="feature-card bg-white p-6 flex gap-4">
+        <div class="text-3xl shrink-0">💻</div>
+        <div><h4 class="font-semibold text-navy mb-1">Computer Lab</h4><p class="text-sm text-gray-500">Modern computers with internet access, coding classes, and digital literacy programs</p></div>
+      </div>
+      <div class="feature-card bg-white p-6 flex gap-4">
+        <div class="text-3xl shrink-0">📖</div>
+        <div><h4 class="font-semibold text-navy mb-1">Library</h4><p class="text-sm text-gray-500">Rich collection of books, journals, encyclopedias, and reference materials</p></div>
+      </div>
+      <div class="feature-card bg-white p-6 flex gap-4">
+        <div class="text-3xl shrink-0">⚽</div>
+        <div><h4 class="font-semibent text-navy mb-1">Sports Ground</h4><p class="text-sm text-gray-500">Cricket, football, kabaddi, athletics, and indoor games facilities</p></div>
+      </div>
+      <div class="feature-card bg-white p-6 flex gap-4">
+        <div class="text-3xl shrink-0">🚌</div>
+        <div><h4 class="font-semibold text-navy mb-1">Transport</h4><p class="text-sm text-gray-500">Safe, GPS-tracked school buses covering Dalmiyanagar and Dehri-on-Sone routes</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section id="gallery" class="py-20 bg-cream" aria-label="Gallery Section">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-14">
+      <p class="section-tag mb-2">Campus Life</p>
+      <h2 class="font-serif text-3xl md:text-4xl font-bold text-navy">Life at <span class="text-gold">SGN Thukra</span></h2>
+      <div class="gold-line mx-auto mt-4"></div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <div class="gallery-item-inner" style="background:linear-gradient(135deg,#0B2342,#163564)">
+          <div class="text-center text-white p-6">
+            <div class="text-5xl mb-3">🎓</div>
+            <p class="font-serif font-bold">Annual Day Celebration</p>
+            <p class="text-xs text-white/60 mt-1">Cultural performances & award ceremonies</p>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-item-inner" style="background:linear-gradient(135deg,#9E6E18,#C8922A)">
+          <div class="text-center text-white p-4">
+            <div class="text-4xl mb-2">🏆</div>
+            <p class="font-serif font-bold text-sm">Sports Meet</p>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-item-inner" style="background:linear-gradient(135deg,#1a4a2e,#2d7a4f)">
+          <div class="text-center text-white p-4">
+            <div class="text-4xl mb-2">🔬</div>
+            <p class="font-serif font-bold text-sm">Science Exhibition</p>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-item-inner" style="background:linear-gradient(135deg,#4a1a6e,#7a2daf)">
+          <div class="text-center text-white p-4">
+            <div class="text-4xl mb-2">🎨</div>
+            <p class="font-serif font-bold text-sm">Art & Craft</p>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-item-inner" style="background:linear-gradient(135deg,#6e2a1a,#af4d2d)">
+          <div class="text-center text-white p-4">
+            <div class="text-4xl mb-2">📚</div>
+            <p class="font-serif font-bold text-sm">Reading Week</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ADMISSION ===== -->
+<section id="admission" class="py-20 bg-navy" aria-label="Admission Section">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="grid lg:grid-cols-2 gap-14 items-start">
+      <!-- Info -->
+      <div>
+        <p class="section-tag mb-2" style="color:#E8B84B">Admissions Open</p>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-white mb-4">Join Us for <span class="text-gold">2025–26</span> Session</h2>
+        <div class="gold-line mb-6"></div>
+        <p class="text-white/70 mb-8 leading-relaxed">We welcome applications for all classes from Nursery to Class XII. Our admission process is transparent, merit-based, and designed to identify enthusiastic learners who will thrive in our environment.</p>
+        <div class="space-y-4">
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 rounded-full bg-gold/20 border border-gold/40 flex items-center justify-center text-gold font-bold text-sm shrink-0">1</div>
+            <div>
+              <h4 class="text-white font-semibold text-sm">Pick up / Download Form</h4>
+              <p class="text-white/50 text-xs">Available at school office or request below</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 rounded-full bg-gold/20 border border-gold/40 flex items-center justify-center text-gold font-bold text-sm shrink-0">2</div>
+            <div>
+              <h4 class="text-white font-semibold text-sm">Submit Documents</h4>
+              <p class="text-white/50 text-xs">Birth certificate, previous marksheet, Aadhaar, passport photo</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 rounded-full bg-gold/20 border border-gold/40 flex items-center justify-center text-gold font-bold text-sm shrink-0">3</div>
+            <div>
+              <h4 class="text-white font-semibold text-sm">Entrance Assessment</h4>
+              <p class="text-white/50 text-xs">For Classes III and above — a simple aptitude test</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 rounded-full bg-gold/20 border border-gold/40 flex items-center justify-center text-gold font-bold text-sm shrink-0">4</div>
+            <div>
+              <h4 class="text-white font-semibold text-sm">Confirmation & Fee Payment</h4>
+              <p class="text-white/50 text-xs">Receive admission letter and complete enrollment formalities</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Form -->
+      <div class="bg-cream rounded-2xl p-8">
+        <h3 class="font-serif font-bold text-navy text-xl mb-6">Request Information</h3>
+        <div class="space-y-4">
+          <div>
+            <label class="block text-xs font-semibold text-navy/70 mb-1 uppercase tracking-wide">Parent / Guardian Name</label>
+            <input type="text" placeholder="Full Name" class="w-full border border-stone rounded-lg px-4 py-2.5 text-sm text-navy focus:outline-none focus:border-gold bg-white">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-navy/70 mb-1 uppercase tracking-wide">Student Name</label>
+            <input type="text" placeholder="Child's Name" class="w-full border border-stone rounded-lg px-4 py-2.5 text-sm text-navy focus:outline-none focus:border-gold bg-white">
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-navy/70 mb-1 uppercase tracking-wide">Class Applying For</label>
+              <select class="w-full border border-stone rounded-lg px-4 py-2.5 text-sm text-navy focus:outline-none focus:border-gold bg-white">
+                <option>Nursery</option><option>LKG</option><option>UKG</option>
+                <option>Class I</option><option>Class II</option><option>Class III</option>
+                <option>Class IV</option><option>Class V</option><option>Class VI</option>
+                <option>Class VII</option><option>Class VIII</option><option>Class IX</option>
+                <option>Class X</option><option>Class XI</option><option>Class XII</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-navy/70 mb-1 uppercase tracking-wide">Mobile Number</label>
+              <input type="tel" placeholder="10-digit number" class="w-full border border-stone rounded-lg px-4 py-2.5 text-sm text-navy focus:outline-none focus:border-gold bg-white">
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-navy/70 mb-1 uppercase tracking-wide">Message (Optional)</label>
+            <textarea rows="3" placeholder="Any queries or specific requirements..." class="w-full border border-stone rounded-lg px-4 py-2.5 text-sm text-navy focus:outline-none focus:border-gold bg-white resize-none"></textarea>
+          </div>
+          <button onclick="submitForm()" class="w-full bg-navy hover:bg-navy-light text-white py-3 rounded-lg font-semibold transition-colors text-sm">
+            Submit Enquiry →
+          </button>
+          <p class="text-xs text-center text-gray-400">We'll contact you within 24 hours on your mobile number</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="py-16 bg-white" aria-label="Testimonials">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-10">
+      <p class="section-tag mb-2">What Parents Say</p>
+      <h2 class="font-serif text-2xl md:text-3xl font-bold text-navy">Trusted by <span class="text-gold">Families</span></h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="feature-card p-6 bg-cream">
+        <div class="text-gold text-2xl mb-3">❝</div>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">"The teachers here are exceptionally dedicated. My daughter's confidence and academic performance have grown tremendously since joining SGN Thukra Convent."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-navy flex items-center justify-center text-white text-xs font-bold">RK</div>
+          <div><p class="font-semibold text-navy text-sm">Rajesh Kumar</p><p class="text-xs text-gray-400">Parent, Class VII</p></div>
+        </div>
+      </div>
+      <div class="feature-card p-6 bg-cream">
+        <div class="text-gold text-2xl mb-3">❝</div>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">"Best school in the Dalmiyanagar area. The discipline, English-medium teaching, and extracurricular activities make it stand apart."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-gold flex items-center justify-center text-white text-xs font-bold">SP</div>
+          <div><p class="font-semibold text-navy text-sm">Sunita Prasad</p><p class="text-xs text-gray-400">Parent, Class X</p></div>
+        </div>
+      </div>
+      <div class="feature-card p-6 bg-cream">
+        <div class="text-gold text-2xl mb-3">❝</div>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">"My son cleared his JEE Mains foundation test after the preparation support provided by SGN Thukra Convent's senior faculty. Highly recommended."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-navy-light flex items-center justify-center text-white text-xs font-bold">AM</div>
+          <div><p class="font-semibold text-navy text-sm">Arvind Mishra</p><p class="text-xs text-gray-400">Parent, Class XII</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="py-20 bg-stone" aria-label="Contact Section">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-12">
+      <p class="section-tag mb-2">Get In Touch</p>
+      <h2 class="font-serif text-3xl md:text-4xl font-bold text-navy">Contact <span class="text-gold">Us</span></h2>
+      <div class="gold-line mx-auto mt-4"></div>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6 mb-10">
+      <div class="bg-white rounded-2xl p-6 text-center shadow-sm">
+        <div class="text-3xl mb-3">📍</div>
+        <h4 class="font-serif font-bold text-navy mb-2">Address</h4>
+        <p class="text-sm text-gray-600">SGN Thukra Convent School<br>Dalmiyanagar, Dehri-on-Sone<br>Rohtas District, Bihar – 821305</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 text-center shadow-sm">
+        <div class="text-3xl mb-3">📞</div>
+        <h4 class="font-serif font-bold text-navy mb-2">Phone</h4>
+        <p class="text-sm text-gray-600">Office: +91 61842 XXXXX<br>Admission Cell: +91 XXXXX XXXXX</p>
+        <p class="text-xs text-gray-400 mt-2">Mon – Sat: 8:00 AM – 3:00 PM</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 text-center shadow-sm">
+        <div class="text-3xl mb-3">✉️</div>
+        <h4 class="font-serif font-bold text-navy mb-2">Email</h4>
+        <p class="text-sm text-gray-600">info@sgnthukraconvent.edu.in<br>admission@sgnthukraconvent.edu.in</p>
+        <p class="text-xs text-gray-400 mt-2">Response within 24 hours</p>
+      </div>
+    </div>
+    <!-- Map placeholder -->
+    <div class="rounded-2xl overflow-hidden shadow-md" style="height:280px; background:linear-gradient(135deg,#0B2342 0%,#163564 50%,#0B2342 100%); display:flex; align-items:center; justify-content:center;">
+      <div class="text-center text-white">
+        <div class="text-5xl mb-3">🗺️</div>
+        <p class="font-serif font-bold text-lg">Dalmiyanagar, Dehri-on-Sone</p>
+        <p class="text-white/60 text-sm mt-1">Rohtas District, Bihar – 821305</p>
+        <a href="https://maps.google.com/?q=Dalmiyanagar+Dehri+Rohtas+Bihar" target="_blank" rel="noopener" class="mt-4 inline-block bg-gold hover:bg-gold-light text-white text-sm px-5 py-2 rounded-full transition-colors">Open in Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-navy-dark py-10" aria-label="Footer">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="grid md:grid-cols-4 gap-8 mb-8">
+      <div class="md:col-span-2">
+        <div class="flex items-center gap-3 mb-3">
+          <div class="w-9 h-9 rounded-full bg-gold flex items-center justify-center text-white font-serif font-bold text-sm">SGN</div>
+          <div>
+            <p class="text-white font-serif font-bold text-sm">SGN Thukra Convent School</p>
+            <p class="text-gold text-xs">Dalmiyanagar, Rohtas, Bihar</p>
+          </div>
+        </div>
+        <p class="text-white/50 text-xs leading-relaxed max-w-xs">Committed to nurturing every child's potential through quality education, values, and holistic development in the Dehri-on-Sone region.</p>
+      </div>
+      <div>
+        <h5 class="text-gold text-xs uppercase tracking-widest font-semibold mb-3">Quick Links</h5>
+        <ul class="space-y-2 text-xs text-white/50">
+          <li><a href="#about" class="hover:text-gold transition-colors">About School</a></li>
+          <li><a href="#academics" class="hover:text-gold transition-colors">Academic Programs</a></li>
+          <li><a href="#facilities" class="hover:text-gold transition-colors">Facilities</a></li>
+          <li><a href="#admission" class="hover:text-gold transition-colors">Admission</a></li>
+          <li><a href="#contact" class="hover:text-gold transition-colors">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="text-gold text-xs uppercase tracking-widest font-semibold mb-3">Location</h5>
+        <p class="text-white/50 text-xs leading-relaxed">Dalmiyanagar,<br>Dehri-on-Sone,<br>Rohtas District, Bihar<br>PIN: 821305</p>
+        <div class="mt-4 flex gap-2">
+          <a href="#" aria-label="Facebook" class="w-7 h-7 rounded-full bg-white/10 hover:bg-gold flex items-center justify-center text-white text-xs transition-colors">f</a>
+          <a href="#" aria-label="WhatsApp" class="w-7 h-7 rounded-full bg-white/10 hover:bg-gold flex items-center justify-center text-white text-xs transition-colors">W</a>
+          <a href="#" aria-label="YouTube" class="w-7 h-7 rounded-full bg-white/10 hover:bg-gold flex items-center justify-center text-white text-xs transition-colors">▶</a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p class="text-white/30 text-xs">© 2025 SGN Thukra Convent School, Dalmiyanagar, Rohtas. All rights reserved.</p>
+      <p class="text-white/30 text-xs">Dehri-on-Sone · Rohtas · Bihar · India</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Toast -->
+<div id="toast" class="fixed bottom-6 right-6 bg-green-600 text-white px-5 py-3 rounded-xl shadow-lg text-sm font-medium transform translate-y-20 opacity-0 transition-all duration-500 z-50">
+  ✅ Enquiry submitted! We'll contact you soon.
+</div>
+
+<script>
+// Navbar scroll
+window.addEventListener('scroll', () => {
+  const nb = document.getElementById('navbar');
+  nb.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// Mobile menu
+const btn = document.getElementById('menu-btn');
+const menu = document.getElementById('mobile-menu');
+btn.addEventListener('click', () => {
+  const open = menu.classList.toggle('open');
+  btn.setAttribute('aria-expanded', open);
+});
+function closeMobile() { menu.classList.remove('open'); }
+
+// Form submit
+function submitForm() {
+  const toast = document.getElementById('toast');
+  toast.classList.remove('translate-y-20', 'opacity-0');
+  setTimeout(() => toast.classList.add('translate-y-20', 'opacity-0'), 3500);
+}
+
+// Active nav link
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-link');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) current = s.id; });
+  navLinks.forEach(a => {
+    a.classList.remove('text-gold');
+    if (a.getAttribute('href') === '#' + current) a.classList.add('text-gold');
+  });
+});
+</script>
+</body>
+</html>
